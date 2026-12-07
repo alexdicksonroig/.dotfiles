@@ -4,6 +4,7 @@ return {
     		require('oil').setup{
   			prompt_save_on_select_new_entry = false,
   			skip_confirm_for_simple_edits = true,
+			columns = {},
   			view_options = {
     				-- Show files and directories that start with "."
     				show_hidden = true,

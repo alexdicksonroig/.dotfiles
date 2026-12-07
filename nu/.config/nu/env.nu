@@ -22,6 +22,7 @@ $env.PATH = [
     "/opt/homebrew/opt/llvm@12/bin",
     "/opt/homebrew/bin",
     "/opt/homebrew/sbin",
+    $"($env.HOME)/.dotfiles/bin",
     $"($env.HOME)/.local/bin",
     $"($env.HOME)/.opencode/bin"
     "/sbin"

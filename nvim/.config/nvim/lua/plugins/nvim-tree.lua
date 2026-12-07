@@ -1,8 +1,5 @@
 return {
 	"nvim-tree/nvim-tree.lua",
-	dependencies = {
-		"nvim-tree/nvim-web-devicons",
-	},
 	keys = {
 		{ "<leader>e", "<cmd>NvimTreeToggle<cr>", desc = "Toggle file explorer" },
 	},
@@ -18,5 +15,6 @@ return {
 			width = 80,
 			number = true,
 		},
+		renderer = { icons = { show = { file = false, folder = false, folder_arrow = false, git = false } } },
 	},
-	}
+}

@@ -6,6 +6,7 @@ exiftool
 fd
 fzf
 gh
+git-delta
 jq
 mkcert
 neovim

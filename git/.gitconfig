@@ -22,3 +22,5 @@
 [user]
 	email = alexdicksonroig@gmail.com
 	name = alexdicksonroig
+[url "git@github.com:"]
+	insteadOf = https://github.com/

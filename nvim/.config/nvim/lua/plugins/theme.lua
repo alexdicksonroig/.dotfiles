@@ -5,47 +5,11 @@ return { "ellisonleao/gruvbox.nvim", priority = 1000 , config = true, 	init = fu
 }
 --]]
 ---[[
-return { -- You can easily change to a different colorscheme.
-	-- Change the name of the colorscheme plugin below, and then
-	-- change the command in the config to whatever the name of that colorscheme is.
-	--
-	-- If you want to see what colorschemes are already installed, you can use `:Telescope colorscheme`.
+return {
 	"folke/tokyonight.nvim",
-	priority = 1000, -- Make sure to load this before all the other start plugins.
-	opts = {
-		on_highlights = function(hl)
-			hl.diffAdded.bg, hl.diffRemoved.bg, hl.diffChanged.bg = nil, nil, nil
-		end,
-	},
-	init = function()
-		local function system_appearance()
-			if vim.fn.has("macunix") == 1 then
-				local output = vim.fn.system({ "defaults", "read", "-g", "AppleInterfaceStyle" })
-				return vim.v.shell_error == 0 and output:match("Dark") and "dark" or "light"
-			end
-
-			return "dark"
-		end
-
-		local function apply_theme()
-			local appearance = system_appearance()
-			local colorscheme = appearance == "light" and "tokyonight-day" or "tokyonight"
-
-			if vim.o.background == appearance and vim.g.colors_name == colorscheme then
-				return
-			end
-
-			vim.o.background = appearance
-			vim.cmd.colorscheme(colorscheme)
-		end
-
-		apply_theme()
-
-		vim.api.nvim_create_autocmd({ "FocusGained", "VimResume" }, {
-			desc = "Follow system appearance for the colorscheme",
-			group = vim.api.nvim_create_augroup("system-appearance-colorscheme", { clear = true }),
-			callback = apply_theme,
-		})
+	priority = 1000,
+	config = function()
+		vim.cmd.colorscheme("tokyonight-night")
 	end,
 }
 --]]

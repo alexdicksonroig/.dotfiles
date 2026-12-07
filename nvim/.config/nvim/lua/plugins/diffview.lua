@@ -7,5 +7,9 @@ return {
 		{ "<leader>vh", "<cmd>DiffviewFileHistory %<cr>", desc = "Diffview current file history" },
 		{ "<leader>vH", "<cmd>DiffviewFileHistory<cr>", desc = "Diffview repo history" },
 	},
-	opts = {},
+	opts = {
+		use_icons = false,
+		icons = { folder_closed = "", folder_open = "" },
+		signs = { fold_closed = "", fold_open = "" },
+	},
 }
